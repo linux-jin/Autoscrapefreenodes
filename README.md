@@ -5,17 +5,36 @@
 ![XiaoXi](https://img.shields.io/badge/XiaoXi-1449-orange)
 ![kooker.jp](https://img.shields.io/badge/kooker.jp-1449-purple)
 
-> **最后同步时间**：`2026-12-02 13:31:30` (北京时间)
-> **ISO 时间**：`2026-12-02T05:31:30.594Z`
+> **最后同步时间**：2026/12/02 21:32:16 (北京时间)
+> **ISO 时间**：2026-12-02T13:32:16.951Z
 
-### 📊 节点统计
-- **SubsCheck 节点数**：`1463`
-- **XiaoXi 节点数**：`1449`
-- **kooker.jp 节点数**：`1449`
+### 节点统计
+- **有效节点数**: 1509
+- **平均质量分**: 81/100
+- **总质量分**: 122229
+
+### 🌍 地区分布
+- **美国**: 1055 nodes
+- **德国**: 143 nodes
+- **荷兰**: 86 nodes
+- **新加坡**: 49 nodes
+- **日本**: 44 nodes
+- **英国**: 39 nodes
+- **法国**: 29 nodes
+- **澳大利亚**: 15 nodes
+- **韩国**: 14 nodes
+- **加拿大**: 14 nodes
+- **中国**: 13 nodes
+- **香港**: 7 nodes
+- **台湾**: 1 nodes
 
 ### 🚀 订阅链接
-| 类型 | 订阅地址 |
-| :--- | :--- |
+- **Mihomo / Clash Meta**: [mihomo.yaml](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/mihomo.yaml)
+- **Clash / Standard**: [all.yaml](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/all.yaml)
+- **Base64 (通用)**: [base64.txt](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/base64.txt)
+- **通用TXT (XiaoXi)**: [byxiaoxi.txt](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/byxiaoxi.txt)
+- **通用TXT (kooker.jp)**: [kooker.jp.txt](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/kooker.jp.txt)
+--- | :--- |
 | **Mihomo / Clash Meta** | [`mihomo.yaml`](https://raw.githubusercontent.com/Andy181-github/AutoScrapeFreeNodes/main/mihomo.yaml) |
 | **Clash / Standard** | [`all.yaml`](https://raw.githubusercontent.com/Andy181-github/AutoScrapeFreeNodes/main/all.yaml) |
 | **Base64 (通用)** | [`base64.txt`](https://raw.githubusercontent.com/Andy181-github/AutoScrapeFreeNodes/main/base64.txt) |
