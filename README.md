@@ -1,40 +1,21 @@
 # 🌐 订阅自动更新
 
 ![Update](https://img.shields.io/badge/更新频率-每2小时-blue)
-![SubsCheck](https://img.shields.io/badge/SubsCheck-2015-green)
-![XiaoXi](https://img.shields.io/badge/XiaoXi-2005-orange)
-![kooker.jp](https://img.shields.io/badge/kooker.jp-2005-purple)
+![SubsCheck](https://img.shields.io/badge/SubsCheck-1858-green)
+![XiaoXi](https://img.shields.io/badge/XiaoXi-1836-orange)
+![kooker.jp](https://img.shields.io/badge/kooker.jp-1836-purple)
 
-> **最后同步时间**：2026/12/22 06:52:03 (北京时间)
-> **ISO 时间**：2026-12-21T22:52:03.982Z
+> **最后同步时间**：`2026-12-22 10:58:23` (北京时间)
+> **ISO 时间**：`2026-12-22T02:58:23.179Z`
 
-### 节点统计
-- **有效节点数**: 2024
-- **平均质量分**: 81/100
-- **总质量分**: 163944
-
-### 🌍 地区分布
-- **美国**: 1132 nodes
-- **德国**: 329 nodes
-- **英国**: 171 nodes
-- **荷兰**: 88 nodes
-- **日本**: 75 nodes
-- **加拿大**: 69 nodes
-- **法国**: 54 nodes
-- **新加坡**: 40 nodes
-- **澳大利亚**: 18 nodes
-- **中国**: 15 nodes
-- **香港**: 13 nodes
-- **韩国**: 11 nodes
-- **台湾**: 9 nodes
+### 📊 节点统计
+- **SubsCheck 节点数**：`1858`
+- **XiaoXi 节点数**：`1836`
+- **kooker.jp 节点数**：`1836`
 
 ### 🚀 订阅链接
-- **Mihomo / Clash Meta**: [mihomo.yaml](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/mihomo.yaml)
-- **Clash / Standard**: [all.yaml](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/all.yaml)
-- **Base64 (通用)**: [base64.txt](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/base64.txt)
-- **通用TXT (XiaoXi)**: [byxiaoxi.txt](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/byxiaoxi.txt)
-- **通用TXT (kooker.jp)**: [kooker.jp.txt](https://raw.githubusercontent.com/Andy181-github/Autoscrapefreenodes/main/kooker.jp.txt)
---- | :--- |
+| 类型 | 订阅地址 |
+| :--- | :--- |
 | **Mihomo / Clash Meta** | [`mihomo.yaml`](https://raw.githubusercontent.com/Andy181-github/AutoScrapeFreeNodes/main/mihomo.yaml) |
 | **Clash / Standard** | [`all.yaml`](https://raw.githubusercontent.com/Andy181-github/AutoScrapeFreeNodes/main/all.yaml) |
 | **Base64 (通用)** | [`base64.txt`](https://raw.githubusercontent.com/Andy181-github/AutoScrapeFreeNodes/main/base64.txt) |
