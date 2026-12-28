@@ -1,17 +1,17 @@
 # 🌐 订阅自动更新
 
 ![Update](https://img.shields.io/badge/更新频率-每2小时-blue)
-![SubsCheck](https://img.shields.io/badge/SubsCheck-766-green)
-![XiaoXi](https://img.shields.io/badge/XiaoXi-761-orange)
-![kooker.jp](https://img.shields.io/badge/kooker.jp-761-purple)
+![SubsCheck](https://img.shields.io/badge/SubsCheck-745-green)
+![XiaoXi](https://img.shields.io/badge/XiaoXi-741-orange)
+![kooker.jp](https://img.shields.io/badge/kooker.jp-741-purple)
 
-> **最后同步时间**：`2026-12-28 09:47:22` (北京时间)
-> **ISO 时间**：`2026-12-28T01:47:22.081Z`
+> **最后同步时间**：`2026-12-28 16:58:14` (北京时间)
+> **ISO 时间**：`2026-12-28T08:58:14.763Z`
 
 ### 📊 节点统计
-- **SubsCheck 节点数**：`766`
-- **XiaoXi 节点数**：`761`
-- **kooker.jp 节点数**：`761`
+- **SubsCheck 节点数**：`745`
+- **XiaoXi 节点数**：`741`
+- **kooker.jp 节点数**：`741`
 
 ### 🚀 订阅链接
 | 类型 | 订阅地址 |
